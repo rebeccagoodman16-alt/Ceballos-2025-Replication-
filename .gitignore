@@ -1,0 +1,20 @@
+# OS and editor files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Scratch files
+scratch/
+
+# Files written when the progression notebooks are rerun
+progression/cache/
+progression/figures/
+progression/ca1_results_v3/
+progression/CA1_TwoComp_Results/
+progression/CA1_TwoComp_Baselines/
+progression/Fig2_Comparisons/
+progression/*.png
+progression/*.pdf
+progression/*.svg
+progression/*.csv
