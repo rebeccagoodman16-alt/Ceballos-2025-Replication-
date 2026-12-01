@@ -1,0 +1,34 @@
+{
+  "protocol": "theta_plus_gamma",
+  "site": "dendrite",
+  "duration": 4000.0,
+  "dt": 0.025,
+  "stim_start_ms": 200.0,
+  "stim_end_ms": 3800.0,
+  "analysis_start": 500.0,
+  "analysis_end": 3800.0,
+  "burst_isi": 14.0,
+  "seed": 0,
+  "stim": {
+    "start": 200.0,
+    "end": 3800.0,
+    "Iapp": 1.0,
+    "Iapp_site": "soma"
+  },
+  "model": {
+    "Gnap": 0.93,
+    "Gkbar": 5.86,
+    "D": 9.6e-06,
+    "gac": 0.2,
+    "Gh": 8.46,
+    "Eh": 32.9,
+    "Ga": 2.8,
+    "Gm": 2.4,
+    "Gca": 0.17,
+    "Gc": 9.05,
+    "Gsahp": 2.8,
+    "init_gates": "original",
+    "c_gate_mode": "source"
+  },
+  "version": "ceballos2025-two-comp-rebuild-v1"
+}

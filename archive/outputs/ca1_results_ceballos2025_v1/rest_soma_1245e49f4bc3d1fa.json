@@ -1,0 +1,32 @@
+{
+  "protocol": "rest",
+  "site": "soma",
+  "duration": 4000.0,
+  "dt": 0.025,
+  "stim_start_ms": null,
+  "stim_end_ms": null,
+  "analysis_start": 500.0,
+  "analysis_end": 3800.0,
+  "burst_isi": 14.0,
+  "seed": 0,
+  "stim": {
+    "Iapp": 0.0,
+    "Iapp_site": "soma"
+  },
+  "model": {
+    "Gnap": 0.93,
+    "Gkbar": 5.86,
+    "D": 0.0,
+    "gac": 0.2,
+    "Gh": 0.0,
+    "Eh": 32.9,
+    "Ga": 2.8,
+    "Gm": 2.4,
+    "Gca": 0.17,
+    "Gc": 9.05,
+    "Gsahp": 2.8,
+    "init_gates": "original",
+    "c_gate_mode": "source"
+  },
+  "version": "ceballos2025-two-comp-rebuild-v1"
+}

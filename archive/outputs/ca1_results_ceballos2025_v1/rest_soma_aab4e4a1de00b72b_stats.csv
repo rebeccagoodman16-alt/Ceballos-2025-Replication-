@@ -1,0 +1,2 @@
+n_spikes,n_single_events,n_burst_events,n_burst_spikes,spike_rate_hz,SS_rate_hz,BS_event_rate_hz,burst_spike_rate_hz,isi_cv,analysis_start_ms,analysis_end_ms,burst_threshold_ms
+0,0,0,0,0.0,0.0,0.0,0.0,,500.0,3800.0,14.0
